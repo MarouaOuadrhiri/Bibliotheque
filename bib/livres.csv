@@ -1,0 +1,5 @@
+id,type,titre,auteur,annee,isbn,disponible,emprunts,emplacement,note,nombreAvis,info_supplementaire
+1,Roman,L'Étranger,Albert Camus,1942,9782070360024,true,1,rangement droit,0.0,0,Philosophique|184
+2,Roman,1984,George Orwell,1949,9780451524935,false,1,bureau,0.0,0,Science-fiction|329
+3,Thèse,Intelligence Artificielle et Big Data,Ahmed Mansouri,2021,9780123456789,true,0,rangement informatique,0.0,0,Informatique|Université Mohammed V|Pr. Karim El Fassi
+4,Thèse,Réseaux informatiques avancés,Fatima Zahra,2020,9780987654321,true,0,rangement Reseau,0.0,0,Réseaux|ENSIAS|Pr. Hassan Rachidi

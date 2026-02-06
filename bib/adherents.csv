@@ -1,0 +1,4 @@
+id,nom,prenom,email,telephone,adresse,dateInscription,typeAbonnement,actif,soldeAmendes
+1,Benali,Youssef,youssef.benali@gmail.com,0612345678,"Casablanca, Maroc",2026-02-05,Standard,true,0.00
+2,El Amrani,Sara,sara.elamrani@gmail.com,0656783456,Meknes,2026-02-05,Premium,true,0.00
+3,Haddad,Omar,omar.haddad@gmail.com,0798765432,Rabat Maroc,2026-02-05,VIP,true,0.00
