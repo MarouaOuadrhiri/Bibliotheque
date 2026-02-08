@@ -92,13 +92,13 @@ public class Emprunt implements Serializable {
     }
      /**
      * Calcule l'amende en fonction du nombre de jours de retard.
-     * Chaque jour de retard = 0.50€.
+     * Chaque jour de retard = 1.50DH
      * L'amende est ajoutée au solde de l'adhérent.
      */
     
     private void calculerAmende() {
         long joursRetard = getJoursRetard();
-        amendeCalculee = joursRetard * 0.5; // 0.50€ par jour
+        amendeCalculee = joursRetard * 1.5; // 1.5DH par jour
         adherent.ajouterAmende(amendeCalculee);
     }
     /**

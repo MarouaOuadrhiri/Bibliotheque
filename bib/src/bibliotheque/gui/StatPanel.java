@@ -302,6 +302,7 @@ public class StatPanel extends JPanel {
         // ═══════════════════════════════════════════════════════════════════════
         
         JPanel mainContent = new JPanel(new BorderLayout(0, 0));
+        
         mainContent.setBackground(BACKGROUND_COLOR);
         mainContent.add(cardsPanel, BorderLayout.NORTH);
         
@@ -315,12 +316,13 @@ public class StatPanel extends JPanel {
         // ───────────────────────────────────────────────────────────────────────
         // PANEL GAUCHE: TOP 10 LIVRES
         // ───────────────────────────────────────────────────────────────────────
-        
         JPanel panelTopLivres = creerPanelTable(
             "🏆 Top 10 livres",
             "Les favoris de vos lecteurs",
             PRIMARY_BLUE
         );
+
+          
         
         String[] colonnesTop = {"#", "Titre", "Auteur", "Emprunts"};
         modelTopLivres = new DefaultTableModel(colonnesTop, 0) {
@@ -350,7 +352,7 @@ public class StatPanel extends JPanel {
             "⚠ Emprunts en retard",
             "Nécessitent une attention",
             ACCENT_RED
-        );
+        ); 
         
         String[] colonnesRetards = {"Adhérent", "Livre", "Retard (j)"};
         modelRetards = new DefaultTableModel(colonnesRetards, 0) {
@@ -574,12 +576,12 @@ public class StatPanel extends JPanel {
         headerPanel.setBorder(BorderFactory.createEmptyBorder(0, 0, 10, 0));
         
         JLabel lblTitre = new JLabel(titre);
-        lblTitre.setFont(new Font("Segoe UI", Font.BOLD, 14));
+        lblTitre.setFont(new Font("Segoe UI Emoji", Font.BOLD, 14));
         lblTitre.setForeground(TEXT_DARK);
         lblTitre.setAlignmentX(LEFT_ALIGNMENT);
         
         JLabel lblSubtitle = new JLabel(subtitle);
-        lblSubtitle.setFont(new Font("Segoe UI", Font.PLAIN, 11));
+        lblSubtitle.setFont(new Font("Segoe UI Emoji", Font.PLAIN, 11));
         lblSubtitle.setForeground(TEXT_MUTED);
         lblSubtitle.setAlignmentX(LEFT_ALIGNMENT);
         
@@ -603,7 +605,7 @@ public class StatPanel extends JPanel {
         JTable table = new JTable(model);
         table.setSelectionMode(ListSelectionModel.SINGLE_SELECTION);
         table.setRowHeight(32);
-        table.setFont(new Font("Segoe UI", Font.PLAIN, 12));
+        table.setFont(new Font("Segoe UI emoji", Font.PLAIN, 12));
         table.setGridColor(new Color(243, 244, 246));
         table.setShowVerticalLines(false);
         table.setIntercellSpacing(new Dimension(0, 1));
@@ -623,7 +625,7 @@ public class StatPanel extends JPanel {
                 
                 label.setBackground(headerColor);
                 label.setForeground(Color.WHITE);
-                label.setFont(new Font("Segoe UI", Font.BOLD, 11));
+                label.setFont(new Font("Segoe UI Emoji", Font.BOLD, 11));
                 label.setHorizontalAlignment(JLabel.CENTER);
                 label.setBorder(BorderFactory.createEmptyBorder(0, 8, 0, 8));
                 label.setOpaque(true);

@@ -600,7 +600,7 @@ public class MainFrame extends JFrame {
                 "     • Impossible si retard en cours\n\n" +
                 
                 "  Système d'amendes :\n" +
-                "     • 0,50€ par jour de retard\n" +
+                "     • 1,50DH par jour de retard\n" +
                 "     • Ajout automatique au compte\n\n" +
                 
                 "┌─────────────────────────────────────────────────────────┐\n" +
@@ -614,7 +614,7 @@ public class MainFrame extends JFrame {
                 "     • Emprunts en retard\n\n" +
                 
                 "  Analyses visuelles :\n" +
-                "     • Top 20 des livres populaires\n" +
+                "     • Top 10 des livres populaires\n" +
                 "     • Répartition par type et genre\n" +
                 "     • Graphiques en barres\n\n" +
                 
